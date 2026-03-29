@@ -14,8 +14,8 @@ android {
         applicationId = "com.zarf.mail"
         minSdk = 26
         targetSdk = 34
-        versionCode = 56
-        versionName = "4.5.6"
+        versionCode = 57
+        versionName = "4.5.7"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
 
