@@ -1,0 +1,55 @@
+# Android / Gradle
+.gradle/
+build/
+app/build/
+captures/
+.cxx/
+.externalNativeBuild/
+local.properties
+
+# IDE
+.idea/
+*.iml
+.kotlin/
+.directory
+
+# OS / misc
+.DS_Store
+Thumbs.db
+
+# Signing / secrets
+*.jks
+*.keystore
+keystore.properties
+google-services.json
+
+# Generated APK / AAB
+*.apk
+*.aab
+
+# Logs / crash dumps
+*.log
+hs_err_pid*
+
+# Local scratch files in this repo
+Screenshot_gmail_Zarf.png
+Screenshot_microsoft_Zarf.png
+apkbundlehatası.txt
+ayni_bug.txt
+chatgpt.txt
+error.txt
+geminichat.txt
+hakkinda.txt
+konrtoller-rollback.md
+logcat.txt
+logcat2.log
+microsoft _azure.txt
+pixel9prologcat2.md
+realme5ilogcat.md
+yandexlogcat.md
+yenibuildhatalari*.txt
+
+# Local reference / asset folders not meant for GitHub repo
+backup_icons/
+yeni_iconlar/
+thunderbird-android-main/

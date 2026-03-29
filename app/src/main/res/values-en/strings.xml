@@ -1,0 +1,250 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zarf</string>
+
+    <!-- Common -->
+    <string name="common_add">Add</string>
+    <string name="common_back">Back</string>
+    <string name="common_cancel">Cancel</string>
+    <string name="common_open">Open</string>
+    <string name="common_ok">OK</string>
+
+    <!-- Mailboxes -->
+    <string name="inbox">Inbox</string>
+    <string name="sent">Sent</string>
+    <string name="drafts">Drafts</string>
+    <string name="trash">Trash</string>
+    <string name="spam">Spam</string>
+    <string name="archive">Archive</string>
+    <string name="starred">Starred</string>
+    <string name="all_mail">All Mail</string>
+    <string name="compose">New Email</string>
+    <string name="settings">Settings</string>
+    <string name="search_emails">Search emails…</string>
+    <string name="connect_account">Connect Account</string>
+    <string name="no_emails">No emails yet</string>
+    <string name="no_emails_desc">There are no emails to display in this folder.</string>
+    <string name="loading">Loading…</string>
+
+    <!-- Mail actions -->
+    <string name="sync">Sync</string>
+    <string name="reply">Reply</string>
+    <string name="forward">Forward</string>
+    <string name="delete">Delete</string>
+    <string name="mark_read">Mark as read</string>
+    <string name="mark_unread">Mark as unread</string>
+    <string name="star">Star</string>
+    <string name="unstar">Unstar</string>
+    <string name="send">Send</string>
+    <string name="to">To</string>
+    <string name="subject">Subject</string>
+    <string name="body">Message</string>
+    <string name="add_attachment">Add attachment</string>
+
+    <!-- Auth / setup -->
+    <string name="email_address">Email Address</string>
+    <string name="password">Password</string>
+    <string name="imap_host">IMAP Host</string>
+    <string name="smtp_host">SMTP Host</string>
+    <string name="connect">Connect</string>
+    <string name="sign_in_google">Sign in with Google</string>
+    <string name="sign_in_microsoft">Sign in with Microsoft</string>
+    <string name="connect_imap_button">Other Email (IMAP)</string>
+    <string name="manual_setup">Manual Setup</string>
+    <string name="connect_api_based_title">API-Based Connection</string>
+    <string name="connect_api_based_desc">The app now works with official provider APIs instead of IMAP. Sign in with Google or Microsoft.</string>
+    <string name="connect_manual_setup_disabled_note">Manual IMAP/SMTP setup has been disabled as part of the API migration.</string>
+    <string name="connect_imap_preview_note">Google/Microsoft API flow is recommended. IMAP account support is currently in preview.</string>
+    <string name="connect_google_signin_failed">Google sign-in failed: %1$s</string>
+    <string name="connect_microsoft_signin_failed">Microsoft sign-in failed: %1$s</string>
+    <string name="connect_yahoo_signin_failed">Yahoo sign-in failed: %1$s</string>
+    <string name="connect_yahoo_client_id_missing">Yahoo OAuth Client ID is not configured.</string>
+    <string name="connect_oauth_callback_invalid">OAuth callback was invalid or canceled.</string>
+    <string name="connect_yahoo_redirect_mismatch">Yahoo Redirect URI mismatch. Update the Redirect URI in Yahoo Developer panel to exactly: %1$s</string>
+    <string name="connect_yahoo_scope_not_allowed">Your Yahoo app does not allow required scope: %1$s. Enable Yahoo Mail permission in the Yahoo Developer panel; if not available, use Yahoo IMAP with an app password.</string>
+    <string name="connect_imap_setup_title">IMAP Account Setup</string>
+    <string name="connect_imap_setup_desc">Enter your IMAP/SMTP settings. The account is added after verification.</string>
+    <string name="sign_in_yahoo">Sign in with Yahoo</string>
+    <string name="connect_imap_display_name">Display name (optional)</string>
+    <string name="connect_imap_imap_port">IMAP Port</string>
+    <string name="connect_imap_smtp_port">SMTP Port</string>
+    <string name="connect_imap_use_tls">Use IMAP TLS</string>
+    <string name="connect_imap_use_ssl">Use SMTP SSL</string>
+    <string name="connect_imap_imap_username">IMAP username (optional)</string>
+    <string name="connect_imap_smtp_username">SMTP username (optional)</string>
+    <string name="connect_imap_username_optional_placeholder">Uses your email address when empty</string>
+    <string name="connect_imap_connect_button">Connect IMAP account</string>
+    <string name="connect_imap_error_required_fields">Email, password, IMAP host, and SMTP host are required.</string>
+    <string name="connect_imap_error_invalid_email">Enter a valid email address.</string>
+    <string name="connect_imap_error_invalid_port">Port must be between 1 and 65535.</string>
+    <string name="connect_imap_signin_failed">IMAP connection failed: %1$s</string>
+    <string name="connect_imap_yandex_signin_failed">Yandex authentication failed. Use an app password (not your regular account password) and make sure both &quot;IMAP&quot; and &quot;App passwords and OAuth tokens&quot; are enabled in Yandex settings.</string>
+    <string name="connect_imap_yandex_app_password_hint">For Yandex, use an app password instead of your normal account password.</string>
+    <string name="connect_imap_yandex_open_help">Open Yandex settings page</string>
+    <string name="connect_imap_yahoo_signin_failed">Yahoo authentication failed. Use an app password instead of your normal account password and make sure you generated it in Yahoo security settings.</string>
+    <string name="connect_imap_yahoo_app_password_hint">For Yahoo, use an app password instead of your normal account password.</string>
+    <string name="connect_imap_yahoo_open_help">Open Yahoo app password help</string>
+    <string name="connect_imap_open_help_failed">Help page could not be opened.</string>
+    <string name="connect_imap_rollout_disabled">IMAP support is temporarily disabled in this build.</string>
+    <string name="connect_imap_discovery_searching">Finding server settings…</string>
+    <string name="connect_imap_discovery_found">Configuration found. Server fields were filled automatically.</string>
+    <string name="connect_imap_discovery_not_found">Configuration not found. Please enter IMAP/SMTP settings manually.</string>
+    <string name="connect_imap_discovery_error">Error while discovering configuration: %1$s</string>
+    <string name="connect_imap_discovery_retry">Retry</string>
+    <string name="connect_imap_discovery_source">Source: %1$s</string>
+    <string name="connect_imap_discovery_untrusted">Configuration found from an untrusted source. Verify fields before continuing.</string>
+    <string name="connect_imap_discovery_oauth_only">This provider prefers OAuth2. Use the API-based sign-in flow when possible.</string>
+
+    <!-- Compose -->
+    <string name="compose_from_label">From</string>
+    <string name="compose_add_recipient_hint">Add recipient</string>
+    <string name="compose_add_recipient_title">Add Recipient</string>
+    <string name="compose_add_recipient_content_desc">Add contact</string>
+    <string name="compose_add_cc_bcc">Cc/Bcc</string>
+    <string name="compose_cc_label">Cc</string>
+    <string name="compose_bcc_label">Bcc</string>
+    <string name="compose_recipient_email_label">Email</string>
+    <string name="compose_recipient_email_placeholder">example@domain.com</string>
+    <string name="compose_body_placeholder">Write your message...</string>
+    <string name="compose_add_link_title">Add Link</string>
+    <string name="compose_url_label">URL</string>
+    <string name="compose_url_placeholder">https://example.com</string>
+    <string name="compose_default_link_text">link text</string>
+    <string name="compose_error_enter_valid_link">Enter a valid link</string>
+    <string name="compose_add_image_content_desc">Add image</string>
+    <string name="compose_add_file_content_desc">Add file</string>
+    <string name="compose_bold_content_desc">Bold</string>
+    <string name="compose_italic_content_desc">Italic</string>
+    <string name="compose_insert_link_content_desc">Insert link</string>
+    <string name="compose_remove_attachment_content_desc">Remove attachment</string>
+    <string name="compose_default_attachment_name">attachment</string>
+    <string name="compose_attachment_read_failed">Attachment could not be read: %1$s</string>
+    <string name="compose_attachment_add_failed">An error occurred while adding attachment</string>
+    <string name="compose_error_recipient_blank">Recipient address cannot be empty</string>
+    <string name="compose_error_single_valid_recipient">Enter a single valid recipient</string>
+    <string name="compose_error_invalid_recipient">Invalid recipient address: %1$s</string>
+    <string name="compose_error_recipient_already_added">This recipient is already added: %1$s</string>
+    <string name="compose_error_attachment_too_large">Attachment cannot be larger than 10 MB: %1$s</string>
+    <string name="compose_error_attachment_already_added">This attachment is already added: %1$s</string>
+    <string name="compose_forward_subject_prefix">Fwd: %1$s</string>
+    <string name="compose_forward_body_template">\n\n--- Forwarded Message ---\nFrom: %1$s &lt;%2$s&gt;\nSubject: %3$s\n\n%4$s</string>
+    <string name="compose_error_recipient_required">Recipient address is required</string>
+    <string name="compose_error_no_active_account">No active account found</string>
+    <string name="compose_email_sent_success">Email sent successfully</string>
+    <string name="compose_error_unknown">Error</string>
+    <string name="compose_error_generic_fallback">%1$s occurred (see Logcat for details)</string>
+
+    <!-- Email list selection mode -->
+    <string name="email_list_selected_count">%1$d selected</string>
+    <string name="email_list_close_selection">Close selection</string>
+    <string name="email_list_more_options">More options</string>
+    <string name="email_list_mark_spam">Mark as spam</string>
+    <string name="email_list_mark_not_spam">Not spam</string>
+    <string name="email_list_restore_from_trash">Restore to inbox</string>
+    <string name="email_list_restore_selected_success">%1$d emails restored to inbox</string>
+    <string name="email_list_add_star">Add star</string>
+    <string name="email_list_select_all">Select all</string>
+    <string name="email_list_open_attachment_no_app">No app found to open this file</string>
+    <string name="email_list_file_saved">File downloaded</string>
+    <string name="email_list_file_save_failed">File could not be downloaded</string>
+    <string name="email_list_close_search">Close search</string>
+    <string name="email_list_menu">Menu</string>
+    <string name="email_list_search">Search</string>
+    <string name="email_list_clear">Clear</string>
+    <string name="email_list_welcome_title">Welcome</string>
+    <string name="email_list_welcome_desc">Connect an email account to get started.</string>
+    <string name="email_list_no_recipient">No recipient</string>
+    <string name="email_list_show_more_100">Show 100 more</string>
+
+    <!-- Preferences -->
+    <string name="theme">Theme</string>
+    <string name="dark_mode">Dark Mode</string>
+    <string name="light_mode">Light Mode</string>
+    <string name="system_theme">System Theme</string>
+    <string name="notifications">Notifications</string>
+    <string name="auto_sync">Auto Sync</string>
+    <string name="sync_interval">Sync Interval</string>
+    <string name="language">Language</string>
+    <string name="accounts">Accounts</string>
+    <string name="add_account">Add Account</string>
+    <string name="remove_account">Remove Account</string>
+    <string name="about">About</string>
+    <string name="version">Version</string>
+
+    <!-- Settings screen -->
+    <string name="settings_accounts_section">Accounts</string>
+    <string name="settings_appearance_section">Appearance</string>
+    <string name="settings_sync_section">Synchronization</string>
+    <string name="settings_swipe_section">Swipe Gestures</string>
+    <string name="settings_auto_sync_subtitle">Automatically fetch new emails in background</string>
+    <string name="settings_sync_interval_minutes">%1$d minutes</string>
+    <string name="settings_theme_desc_system">Follows system theme</string>
+    <string name="settings_theme_desc_light">Always use light theme</string>
+    <string name="settings_theme_desc_dark">Always use dark theme</string>
+    <string name="settings_logout_title">Sign out</string>
+    <string name="settings_logout_message">Do you want to sign out from %1$s?</string>
+    <string name="settings_logout_confirm">Sign out</string>
+    <string name="settings_logout_content_desc">Sign out</string>
+    <string name="settings_swipe_enable_title">Enable swipe gestures</string>
+    <string name="settings_swipe_enable_subtitle">Use swipe actions on list items</string>
+    <string name="settings_swipe_left_title">Swipe left</string>
+    <string name="settings_swipe_right_title">Swipe right</string>
+    <string name="settings_swipe_left_action_dialog_title">Swipe left action</string>
+    <string name="settings_swipe_right_action_dialog_title">Swipe right action</string>
+    <string name="settings_email_notifications_title">Email notifications</string>
+    <string name="settings_email_notifications_subtitle">Show notifications for new emails</string>
+    <string name="settings_version_format">Version %1$s</string>
+    <string name="settings_website">Website</string>
+    <string name="settings_developer">Developer</string>
+    <string name="settings_contact">Contact</string>
+
+    <!-- Swipe actions -->
+    <string name="swipe_action_disabled">Disabled</string>
+    <string name="swipe_action_delete">Delete</string>
+    <string name="swipe_action_spam">Mark as spam</string>
+    <string name="swipe_action_spam_not">Not spam</string>
+    <string name="swipe_action_archive">Archive</string>
+    <string name="swipe_action_toggle_read">Read/Unread</string>
+    <string name="swipe_action_mark_read">Mark as read</string>
+    <string name="swipe_action_mark_unread">Mark as unread</string>
+
+    <!-- Language options -->
+    <string name="language_option_system">System language</string>
+    <string name="language_option_turkish">Turkish</string>
+    <string name="language_option_english">English</string>
+
+    <!-- Status / messages -->
+    <string name="email_sent_success">Email sent</string>
+    <string name="email_sent_error">Email could not be sent</string>
+    <string name="connection_error">Connection error</string>
+    <string name="login_success">Sign in successful</string>
+    <string name="login_error">Sign in failed</string>
+    <string name="no_subject">(No Subject)</string>
+    <string name="notification_channel_new_email_name">New Email</string>
+    <string name="notification_channel_new_email_desc">New email notifications</string>
+    <string name="notification_unknown_sender">Unknown sender</string>
+    <string name="notification_unknown_senders">Senders</string>
+    <string name="notification_summary_and_others">%1$s and others</string>
+
+    <!-- Email detail -->
+    <string name="email_detail_conversation_count">%1$d-message conversation</string>
+    <string name="email_detail_quick_reply_hint">Write a quick reply...</string>
+    <string name="email_detail_link_open_failed">Link could not be opened</string>
+    <string name="email_detail_avatar_content_desc">%1$s profile photo</string>
+    <string name="email_detail_show_details">Show details</string>
+    <string name="email_detail_hide_details">Hide details</string>
+    <string name="email_detail_to">To: %1$s</string>
+    <string name="email_detail_from_with_email">From: %1$s &lt;%2$s&gt;</string>
+    <string name="email_detail_from_without_email">From: %1$s</string>
+    <string name="email_detail_from_clip_label">from_email</string>
+    <string name="email_detail_copy_from_email">Copy sender email</string>
+    <string name="email_detail_copied">Copied</string>
+    <string name="email_detail_attachments_count">Attachments (%1$d)</string>
+    <string name="common_download">Download</string>
+
+    <!-- Notification plurals -->
+    <plurals name="notification_new_emails_title">
+        <item quantity="one">%1$d new email</item>
+        <item quantity="other">%1$d new emails</item>
+    </plurals>
+</resources>

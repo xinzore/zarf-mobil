@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Terms of Service - Zarf</title>
+    <meta name="description" content="Terms of service for the Zarf email client.">
+    <link rel="icon" type="image/png" href="icon/logo-32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #8b5cf6;
+            --bg-dark: #0f0f14;
+            --text: #ffffff;
+            --text-muted: #a1a1aa;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1rem 2rem;
+            background: rgba(15, 15, 20, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text);
+        }
+        .logo img { width: 36px; height: 36px; }
+        .logo span { font-size: 1.5rem; font-weight: 600; }
+        .nav-actions { display: flex; align-items: center; gap: 1rem; }
+        .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+        .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text); }
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.8rem;
+        }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); font-weight: 600; }
+        .lang-switch a.active { color: var(--text); }
+        main {
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+        .page-header {
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .page-header h1 { font-size: 2.3rem; margin-bottom: 0.5rem; }
+        .updated { color: var(--text-muted); font-size: 0.9rem; }
+        .content h2 {
+            font-size: 1.4rem;
+            margin-top: 2rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+        .content p { color: var(--text-muted); margin-bottom: 0.9rem; }
+        .content ul { color: var(--text-muted); margin-bottom: 0.9rem; padding-left: 1.4rem; }
+        .content li { margin-bottom: 0.5rem; }
+        .highlight-box {
+            background: rgba(139, 92, 246, 0.1);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+        .highlight-box p { color: var(--text); margin: 0; }
+        footer {
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--border);
+            margin-top: 4rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        .footer-logo { display: flex; align-items: center; gap: 0.5rem; }
+        .footer-logo img { width: 24px; height: 24px; }
+        .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+        .footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--text); }
+        .footer-copy { color: var(--text-muted); font-size: 0.875rem; }
+        @media (max-width: 768px) {
+            header { padding: 0.85rem 1rem; }
+            .nav-links { display: none; }
+            .logo span { font-size: 1.2rem; }
+            main { padding-top: 6rem; }
+            .footer-content { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index-en.html" class="logo">
+                <img src="icon/logo-64.png" alt="Zarf logo">
+                <span>Zarf</span>
+            </a>
+            <div class="nav-actions">
+                <ul class="nav-links">
+                    <li><a href="index-en.html">Home</a></li>
+                    <li><a href="privacy-en.html">Privacy</a></li>
+                    <li><a href="terms-en.html" class="active">Terms</a></li>
+                </ul>
+                <div class="lang-switch" aria-label="Language switch">
+                    <a href="terms.html">TR</a>
+                    <span>/</span>
+                    <a href="terms-en.html" class="active">EN</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Terms of Service</h1>
+            <p class="updated">Last updated: March 11, 2026</p>
+        </div>
+
+        <div class="content">
+            <div class="highlight-box">
+                <p><strong>Summary:</strong> Zarf is an open-source email client. The software is provided "as is," and users are responsible for their own usage.</p>
+            </div>
+
+            <h2>1. Acceptance</h2>
+            <p>By downloading, installing, or using Zarf, you agree to these Terms of Service.</p>
+
+            <h2>2. License</h2>
+            <p>Zarf is distributed using an open-source model. Source code and licensing details are published in the GitHub repository.</p>
+
+            <h2>3. Usage rules</h2>
+            <ul>
+                <li>You must use the app in compliance with applicable laws.</li>
+                <li>Spam, abuse, or any violation of third-party rights is not allowed.</li>
+                <li>Provider-specific terms (Google, Microsoft, Yahoo, Yandex, etc.) also apply.</li>
+            </ul>
+
+            <h2>4. Provider connections</h2>
+            <p>Zarf connects to email providers via APIs or IMAP/SMTP. Users are responsible for correct and lawful account authentication credentials.</p>
+
+            <h2>5. Disclaimer of warranties</h2>
+            <p>The app is provided "AS IS" without warranties of uninterrupted operation, fitness for a specific purpose, or compatibility with all providers.</p>
+
+            <h2>6. Limitation of liability</h2>
+            <p>To the maximum extent permitted by law, we are not liable for indirect damages arising from data loss, service interruption, or third-party provider failures.</p>
+
+            <h2>7. Updates</h2>
+            <p>The app and these terms may be updated over time. The latest version will be published on this page.</p>
+
+            <h2>8. Support</h2>
+            <p>Zarf is community-driven. Bug reports and feature requests are handled through GitHub.</p>
+
+            <h2>9. Governing law</h2>
+            <p>Disputes related to these terms are subject to the applicable local law.</p>
+
+            <h2>10. Contact</h2>
+            <p>For questions about these terms:</p>
+            <ul>
+                <li>Email: <a href="mailto:xinzore@gmail.com">xinzore@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/xinzore/Zarf-Mail" target="_blank" rel="noopener">https://github.com/xinzore/Zarf-Mail</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="icon/logo-64.png" alt="Zarf logo">
+                <span>Zarf</span>
+            </div>
+            <div class="footer-links">
+                <a href="privacy-en.html">Privacy Policy</a>
+                <a href="terms-en.html">Terms of Service</a>
+                <a href="https://github.com/xinzore/Zarf-Mail" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <p class="footer-copy">© 2026 Zarf. All rights reserved.</p>
+        </div>
+    </footer>
+</body>
+</html>

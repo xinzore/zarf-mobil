@@ -1,0 +1,270 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zarf</string>
+
+    <!-- Common -->
+    <string name="common_add">Ekle</string>
+    <string name="common_back">Geri</string>
+    <string name="common_cancel">İptal</string>
+    <string name="common_open">Aç</string>
+    <string name="common_ok">Tamam</string>
+
+    <!-- Mailboxes -->
+    <string name="inbox">Gelen Kutusu</string>
+    <string name="sent">Gönderilenler</string>
+    <string name="drafts">Taslaklar</string>
+    <string name="trash">Çöp Kutusu</string>
+    <string name="spam">Spam</string>
+    <string name="archive">Arşiv</string>
+    <string name="starred">Yıldızlı</string>
+    <string name="all_mail">Tüm E-postalar</string>
+    <string name="compose">Yeni E-posta</string>
+    <string name="settings">Ayarlar</string>
+    <string name="search_emails">E-posta ara…</string>
+    <string name="connect_account">Hesap Bağla</string>
+    <string name="no_emails">Henüz e-posta yok</string>
+    <string name="no_emails_desc">Bu klasörde görüntülenecek e-posta bulunmuyor.</string>
+    <string name="loading">Yükleniyor…</string>
+
+    <!-- Mail actions -->
+    <string name="sync">Senkronize Et</string>
+    <string name="reply">Yanıtla</string>
+    <string name="forward">İlet</string>
+    <string name="delete">Sil</string>
+    <string name="mark_read">Okundu İşaretle</string>
+    <string name="mark_unread">Okunmadı İşaretle</string>
+    <string name="star">Yıldızla</string>
+    <string name="unstar">Yıldızı Kaldır</string>
+    <string name="send">Gönder</string>
+    <string name="to">Kime</string>
+    <string name="subject">Konu</string>
+    <string name="body">Mesaj</string>
+    <string name="add_attachment">Dosya Ekle</string>
+
+    <!-- Auth / setup -->
+    <string name="email_address">E-posta Adresi</string>
+    <string name="password">Şifre</string>
+    <string name="imap_host">IMAP Sunucusu</string>
+    <string name="smtp_host">SMTP Sunucusu</string>
+    <string name="connect">Bağlan</string>
+    <string name="sign_in_google">Google ile Giriş</string>
+    <string name="sign_in_microsoft">Microsoft ile Giriş</string>
+    <string name="connect_imap_button">Diğer E-posta (IMAP)</string>
+    <string name="manual_setup">Manuel Kurulum</string>
+    <string name="connect_api_based_title">API Tabanlı Bağlantı</string>
+    <string name="connect_api_based_desc">Uygulama artık IMAP yerine resmi sağlayıcı API\'leriyle çalışır. Google veya Microsoft ile giriş yapın.</string>
+    <string name="connect_manual_setup_disabled_note">Manuel IMAP/SMTP kurulum API geçişi kapsamında devre dışı bırakıldı.</string>
+    <string name="connect_imap_preview_note">Google/Microsoft API akışı önerilir. IMAP hesap desteği ön izleme olarak eklenmiştir.</string>
+    <string name="connect_google_signin_failed">Google giriş başarısız: %1$s</string>
+    <string name="connect_microsoft_signin_failed">Microsoft giriş başarısız: %1$s</string>
+    <string name="connect_yahoo_signin_failed">Yahoo giriş başarısız: %1$s</string>
+    <string name="connect_yahoo_client_id_missing">Yahoo OAuth Client ID yapılandırılmamış.</string>
+    <string name="connect_oauth_callback_invalid">OAuth geri dönüşü geçersiz veya iptal edildi.</string>
+    <string name="connect_yahoo_redirect_mismatch">Yahoo Redirect URI eşleşmiyor. Yahoo Developer panelinde Redirect URI alanını şu değerle birebir güncelleyin: %1$s</string>
+    <string name="connect_yahoo_scope_not_allowed">Yahoo uygulamanız gerekli scope değerini desteklemiyor: %1$s. Yahoo Developer panelinde Mail yetkisini açın; mümkün değilse Yahoo için uygulama şifresiyle IMAP kullanın.</string>
+    <string name="connect_imap_setup_title">IMAP Hesap Kurulumu</string>
+    <string name="connect_imap_setup_desc">IMAP/SMTP bilgilerinizi girin. Doğrulama sonrası hesap eklenir.</string>
+    <string name="sign_in_yahoo">Yahoo ile Giriş</string>
+    <string name="connect_imap_display_name">Görünen ad (isteğe bağlı)</string>
+    <string name="connect_imap_imap_port">IMAP Portu</string>
+    <string name="connect_imap_smtp_port">SMTP Portu</string>
+    <string name="connect_imap_use_tls">IMAP TLS kullan</string>
+    <string name="connect_imap_use_ssl">SMTP SSL kullan</string>
+    <string name="connect_imap_imap_username">IMAP kullanıcı adı (opsiyonel)</string>
+    <string name="connect_imap_smtp_username">SMTP kullanıcı adı (opsiyonel)</string>
+    <string name="connect_imap_username_optional_placeholder">Boş bırakılırsa e-posta adresi kullanılır</string>
+    <string name="connect_imap_connect_button">IMAP hesabını bağla</string>
+    <string name="connect_imap_error_required_fields">E-posta, şifre, IMAP host ve SMTP host zorunludur.</string>
+    <string name="connect_imap_error_invalid_email">Geçerli bir e-posta adresi girin.</string>
+    <string name="connect_imap_error_invalid_port">Port değeri 1 ile 65535 arasında olmalıdır.</string>
+    <string name="connect_imap_signin_failed">IMAP bağlantısı başarısız: %1$s</string>
+    <string name="connect_imap_yandex_signin_failed">Yandex kimlik doğrulaması başarısız. Normal hesap şifresi yerine &quot;Uygulama Şifresi&quot; kullanın ve Yandex ayarlarında &quot;IMAP&quot; ile &quot;Uygulama şifreleri ve OAuth-token&apos;ları&quot; seçeneklerinin açık olduğundan emin olun.</string>
+    <string name="connect_imap_yandex_app_password_hint">Yandex için normal hesap şifresi yerine uygulama şifresi kullanın.</string>
+    <string name="connect_imap_yandex_open_help">Yandex ayar sayfasını aç</string>
+    <string name="connect_imap_yahoo_signin_failed">Yahoo kimlik doğrulaması başarısız. Normal hesap şifresi yerine &quot;Uygulama Şifresi&quot; kullanın ve Yahoo güvenlik ayarlarından uygulama şifresi oluşturduğunuzdan emin olun.</string>
+    <string name="connect_imap_yahoo_app_password_hint">Yahoo için normal hesap şifresi yerine uygulama şifresi kullanın.</string>
+    <string name="connect_imap_yahoo_open_help">Yahoo uygulama şifresi yardımını aç</string>
+    <string name="connect_imap_open_help_failed">Yardım sayfası açılamadı.</string>
+    <string name="connect_imap_yaani_signin_failed">YaaniMail kimlik doğrulaması başarısız. Hesabınızın IMAP ayarlarını YaaniMail web -&gt; ayarlar menüsü üzerinden aktif hale getirmeniz gerekmektedir. Kullanıcı adının @yaani.com / @superonline.com ile bitmesine dikkat edilmelidir.</string>
+    <string name="connect_imap_yaani_app_password_hint">Hesabınızın IMAP ayarlarını YaaniMail web -&gt; ayarlar menüsü üzerinden aktif hale getirmeniz gerekmektedir.</string>
+    <string name="connect_imap_rollout_disabled">IMAP desteği bu sürümde geçici olarak devre dışı.</string>
+    <string name="connect_imap_discovery_searching">Sunucu ayarları aranıyor…</string>
+    <string name="connect_imap_discovery_found">Yapılandırma bulundu. Sunucu alanları otomatik dolduruldu.</string>
+    <string name="connect_imap_discovery_not_found">Yapılandırma bulunamadı. Lütfen IMAP/SMTP alanlarını manuel girin.</string>
+    <string name="connect_imap_discovery_error">Yapılandırma aranırken hata oluştu: %1$s</string>
+    <string name="connect_imap_discovery_retry">Yeniden dene</string>
+    <string name="connect_imap_discovery_source">Kaynak: %1$s</string>
+    <string name="connect_imap_discovery_untrusted">Yapılandırma bulundu ancak kaynak tam güvenilir değil. Devam etmeden alanları kontrol edin.</string>
+    <string name="connect_imap_discovery_oauth_only">Bu sağlayıcı OAuth2 öncelikli çalışıyor. Mümkünse API tabanlı giriş yöntemini kullanın.</string>
+
+    <!-- IMAP auto-discovery step UI (Thunderbird-style) -->
+    <string name="connect_imap_step_email_desc">E-posta adresinizi girin, sunucu ayarlarını otomatik bulmaya çalışacağız.</string>
+    <string name="connect_imap_config_found_title">Yapılandırma bulundu</string>
+    <string name="connect_imap_config_found_subtitle">Otomatik yapılandır</string>
+    <string name="connect_imap_config_not_found_title">Yapılandırma bulunamadı</string>
+    <string name="connect_imap_config_not_found_subtitle">Elle yapılandır</string>
+    <string name="connect_imap_edit_configuration">Yapılandırmayı düzenle</string>
+    <string name="connect_imap_config_incoming">Gelen IMAP yapılandırması</string>
+    <string name="connect_imap_config_outgoing">Giden SMTP yapılandırması</string>
+    <string name="connect_imap_config_label_server">Sunucu</string>
+    <string name="connect_imap_config_label_security">Güvenlik</string>
+    <string name="connect_imap_config_label_username">Kullanıcı adı</string>
+    <string name="connect_imap_config_label_configuration">yapılandırması</string>
+    <string name="connect_imap_oauth_redirect_message">Oturum açmak için e-posta sağlayıcınıza yönlendirileceksiniz. Uygulamaya erişim izni vermeniz gerekiyor.</string>
+    <string name="connect_imap_sign_in">Oturum aç</string>
+    <string name="connect_imap_continue_manually">Elle devam et</string>
+    <string name="connect_imap_next">İleri</string>
+
+    <!-- Compose -->
+    <string name="compose_from_label">Kimden</string>
+    <string name="compose_add_recipient_hint">Alıcı ekle</string>
+    <string name="compose_add_recipient_title">Alıcı Ekle</string>
+    <string name="compose_add_recipient_content_desc">Kişi ekle</string>
+    <string name="compose_add_cc_bcc">Cc/Bcc</string>
+    <string name="compose_cc_label">Cc</string>
+    <string name="compose_bcc_label">Bcc</string>
+    <string name="compose_recipient_email_label">E-posta</string>
+    <string name="compose_recipient_email_placeholder">ornek@domain.com</string>
+    <string name="compose_body_placeholder">Mesajınızı yazın...</string>
+    <string name="compose_add_link_title">Bağlantı Ekle</string>
+    <string name="compose_url_label">URL</string>
+    <string name="compose_url_placeholder">https://ornek.com</string>
+    <string name="compose_default_link_text">bağlantı metni</string>
+    <string name="compose_error_enter_valid_link">Geçerli bir bağlantı girin</string>
+    <string name="compose_add_image_content_desc">Resim ekle</string>
+    <string name="compose_add_file_content_desc">Dosya ekle</string>
+    <string name="compose_bold_content_desc">Kalın</string>
+    <string name="compose_italic_content_desc">İtalik</string>
+    <string name="compose_insert_link_content_desc">Link ekle</string>
+    <string name="compose_remove_attachment_content_desc">Eki kaldır</string>
+    <string name="compose_default_attachment_name">ek</string>
+    <string name="compose_attachment_read_failed">Ek okunamadı: %1$s</string>
+    <string name="compose_attachment_add_failed">Ek eklenirken hata oluştu</string>
+    <string name="compose_error_recipient_blank">Alıcı adresi boş olamaz</string>
+    <string name="compose_error_single_valid_recipient">Tek bir geçerli alıcı girin</string>
+    <string name="compose_error_invalid_recipient">Geçersiz alıcı adresi: %1$s</string>
+    <string name="compose_error_recipient_already_added">Bu alıcı zaten eklendi: %1$s</string>
+    <string name="compose_error_attachment_too_large">Ek boyutu 10 MB\'tan büyük olamaz: %1$s</string>
+    <string name="compose_error_attachment_already_added">Bu ek zaten eklendi: %1$s</string>
+    <string name="compose_forward_subject_prefix">Fwd: %1$s</string>
+    <string name="compose_forward_body_template">\n\n--- İletilen Mesaj ---\nKimden: %1$s &lt;%2$s&gt;\nKonu: %3$s\n\n%4$s</string>
+    <string name="compose_error_recipient_required">Alıcı adresi gerekli</string>
+    <string name="compose_error_no_active_account">Aktif hesap bulunamadı</string>
+    <string name="compose_email_sent_success">E-posta başarıyla gönderildi</string>
+    <string name="compose_error_unknown">Hata</string>
+    <string name="compose_error_generic_fallback">%1$s oluştu (detay logcat\'te)</string>
+
+    <!-- Email list selection mode -->
+    <string name="email_list_selected_count">%1$d tane seçildi</string>
+    <string name="email_list_close_selection">Seçimi kapat</string>
+    <string name="email_list_more_options">Daha fazla seçenek</string>
+    <string name="email_list_mark_spam">Spam olarak işaretle</string>
+    <string name="email_list_mark_not_spam">Spamdan çıkar</string>
+    <string name="email_list_restore_from_trash">Çöpten çıkar</string>
+    <string name="email_list_restore_selected_success">%1$d e-posta gelen kutusuna geri alındı</string>
+    <string name="email_list_add_star">Yıldız ekle</string>
+    <string name="email_list_select_all">Tümünü seç</string>
+    <string name="email_list_open_attachment_no_app">Dosyayı açacak uygulama bulunamadı</string>
+    <string name="email_list_file_saved">Dosya indirildi</string>
+    <string name="email_list_file_save_failed">Dosya indirilemedi</string>
+    <string name="email_list_close_search">Aramayı kapat</string>
+    <string name="email_list_menu">Menü</string>
+    <string name="email_list_search">Ara</string>
+    <string name="email_list_clear">Temizle</string>
+    <string name="email_list_welcome_title">Hoş Geldiniz</string>
+    <string name="email_list_welcome_desc">Başlamak için bir e-posta hesabı bağlayın.</string>
+    <string name="email_list_no_recipient">Alıcı yok</string>
+    <string name="email_list_show_more_100">100 daha göster</string>
+
+    <!-- Preferences -->
+    <string name="theme">Tema</string>
+    <string name="dark_mode">Karanlık Mod</string>
+    <string name="light_mode">Aydınlık Mod</string>
+    <string name="system_theme">Sistem Teması</string>
+    <string name="notifications">Bildirimler</string>
+    <string name="auto_sync">Otomatik Senkronizasyon</string>
+    <string name="sync_interval">Senkronizasyon Aralığı</string>
+    <string name="language">Dil</string>
+    <string name="accounts">Hesaplar</string>
+    <string name="add_account">Hesap Ekle</string>
+    <string name="remove_account">Hesabı Kaldır</string>
+    <string name="about">Hakkında</string>
+    <string name="version">Sürüm</string>
+
+    <!-- Settings screen -->
+    <string name="settings_accounts_section">Hesaplar</string>
+    <string name="settings_appearance_section">Görünüm</string>
+    <string name="settings_sync_section">Senkronizasyon</string>
+    <string name="settings_swipe_section">Kaydırma Hareketleri</string>
+    <string name="settings_auto_sync_subtitle">Yeni e-postaları arka planda otomatik al</string>
+    <string name="settings_sync_interval_minutes">%1$d dakika</string>
+    <string name="settings_theme_desc_system">Sistem temasını takip eder</string>
+    <string name="settings_theme_desc_light">Her zaman açık tema</string>
+    <string name="settings_theme_desc_dark">Her zaman koyu tema</string>
+    <string name="settings_logout_title">Hesaptan çık</string>
+    <string name="settings_logout_message">%1$s hesabından çıkmak istiyor musun?</string>
+    <string name="settings_logout_confirm">Çıkış yap</string>
+    <string name="settings_logout_content_desc">Hesaptan çık</string>
+    <string name="settings_swipe_enable_title">Sağa-sola kaydırmayı etkinleştir</string>
+    <string name="settings_swipe_enable_subtitle">Liste öğelerinde kaydırma eylemlerini kullan</string>
+    <string name="settings_swipe_left_title">Sola kaydırma</string>
+    <string name="settings_swipe_right_title">Sağa kaydırma</string>
+    <string name="settings_swipe_left_action_dialog_title">Sola kaydırma eylemi</string>
+    <string name="settings_swipe_right_action_dialog_title">Sağa kaydırma eylemi</string>
+    <string name="settings_email_notifications_title">E-posta bildirimleri</string>
+    <string name="settings_email_notifications_subtitle">Yeni e-postalarda bildirim göster</string>
+    <string name="settings_version_format">Sürüm %1$s</string>
+    <string name="settings_website">Web sitesi</string>
+    <string name="settings_developer">Geliştirici</string>
+    <string name="settings_contact">İletişim</string>
+
+    <!-- Swipe actions -->
+    <string name="swipe_action_disabled">Devre dışı</string>
+    <string name="swipe_action_delete">Sil</string>
+    <string name="swipe_action_spam">Spam olarak işaretle</string>
+    <string name="swipe_action_spam_not">Spam değil</string>
+    <string name="swipe_action_archive">Arşivle</string>
+    <string name="swipe_action_toggle_read">Okundu/Okunmadı</string>
+    <string name="swipe_action_mark_read">Okundu yap</string>
+    <string name="swipe_action_mark_unread">Okunmadı yap</string>
+
+    <!-- Language options -->
+    <string name="language_option_system">Sistem dili</string>
+    <string name="language_option_turkish">Türkçe</string>
+    <string name="language_option_english">English</string>
+
+    <!-- Status / messages -->
+    <string name="email_sent_success">E-posta gönderildi</string>
+    <string name="email_sent_error">E-posta gönderilemedi</string>
+    <string name="connection_error">Bağlantı hatası</string>
+    <string name="login_success">Giriş başarılı</string>
+    <string name="login_error">Giriş başarısız</string>
+    <string name="no_subject">(Konu Yok)</string>
+    <string name="notification_channel_new_email_name">Yeni E-posta</string>
+    <string name="notification_channel_new_email_desc">Yeni e-posta bildirimleri</string>
+    <string name="notification_unknown_sender">Bilinmeyen gönderici</string>
+    <string name="notification_unknown_senders">Göndericiler</string>
+    <string name="notification_summary_and_others">%1$s ve diğerleri</string>
+
+    <!-- Email detail -->
+    <string name="email_detail_conversation_count">%1$d mesajlık konuşma</string>
+    <string name="email_detail_quick_reply_hint">Hızlı yanıt yaz...</string>
+    <string name="email_detail_link_open_failed">Bağlantı açılamadı</string>
+    <string name="email_detail_avatar_content_desc">%1$s profil fotoğrafı</string>
+    <string name="email_detail_show_details">Detayları göster</string>
+    <string name="email_detail_hide_details">Detayları gizle</string>
+    <string name="email_detail_to">Kime: %1$s</string>
+    <string name="email_detail_from_with_email">Kimden: %1$s &lt;%2$s&gt;</string>
+    <string name="email_detail_from_without_email">Kimden: %1$s</string>
+    <string name="email_detail_from_clip_label">kimden_eposta</string>
+    <string name="email_detail_copy_from_email">Kimden e-postasını kopyala</string>
+    <string name="email_detail_copied">Kopyalandı</string>
+    <string name="email_detail_attachments_count">Ekler (%1$d)</string>
+    <string name="common_download">İndir</string>
+
+    <!-- Notification plurals -->
+    <plurals name="notification_new_emails_title">
+        <item quantity="one">%1$d yeni e-posta</item>
+        <item quantity="other">%1$d yeni e-posta</item>
+    </plurals>
+</resources>

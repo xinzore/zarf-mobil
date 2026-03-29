@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kullanım Şartları - Zarf</title>
+    <meta name="description" content="Zarf e-posta uygulaması kullanım şartları ve koşulları.">
+    <link rel="icon" type="image/png" href="icon/logo-32.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        :root {
+            --primary: #8b5cf6;
+            --bg-dark: #0f0f14;
+            --text: #ffffff;
+            --text-muted: #a1a1aa;
+            --border: rgba(255, 255, 255, 0.1);
+        }
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-dark);
+            color: var(--text);
+            line-height: 1.7;
+            min-height: 100vh;
+        }
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            z-index: 100;
+            padding: 1rem 2rem;
+            background: rgba(15, 15, 20, 0.8);
+            backdrop-filter: blur(20px);
+            border-bottom: 1px solid var(--border);
+        }
+        nav {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+        }
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 0.75rem;
+            text-decoration: none;
+            color: var(--text);
+        }
+        .logo img { width: 36px; height: 36px; }
+        .logo span { font-size: 1.5rem; font-weight: 600; }
+        .nav-actions { display: flex; align-items: center; gap: 1rem; }
+        .nav-links { display: flex; gap: 1.5rem; list-style: none; }
+        .nav-links a { color: var(--text-muted); text-decoration: none; font-size: 0.95rem; }
+        .nav-links a:hover, .nav-links a.active { color: var(--text); }
+        .lang-switch {
+            display: inline-flex;
+            align-items: center;
+            gap: 0.4rem;
+            border: 1px solid var(--border);
+            border-radius: 999px;
+            padding: 0.25rem 0.5rem;
+            font-size: 0.8rem;
+        }
+        .lang-switch a { text-decoration: none; color: var(--text-muted); font-weight: 600; }
+        .lang-switch a.active { color: var(--text); }
+        main {
+            max-width: 840px;
+            margin: 0 auto;
+            padding: 8rem 2rem 4rem;
+        }
+        .page-header {
+            margin-bottom: 2.5rem;
+            padding-bottom: 1.5rem;
+            border-bottom: 1px solid var(--border);
+        }
+        .page-header h1 { font-size: 2.3rem; margin-bottom: 0.5rem; }
+        .updated { color: var(--text-muted); font-size: 0.9rem; }
+        .content h2 {
+            font-size: 1.4rem;
+            margin-top: 2rem;
+            margin-bottom: 0.8rem;
+            color: var(--primary);
+        }
+        .content p { color: var(--text-muted); margin-bottom: 0.9rem; }
+        .content ul { color: var(--text-muted); margin-bottom: 0.9rem; padding-left: 1.4rem; }
+        .content li { margin-bottom: 0.5rem; }
+        .highlight-box {
+            background: rgba(139, 92, 246, 0.1);
+            border: 1px solid rgba(139, 92, 246, 0.3);
+            border-radius: 12px;
+            padding: 1.25rem;
+            margin-bottom: 1.5rem;
+        }
+        .highlight-box p { color: var(--text); margin: 0; }
+        footer {
+            padding: 3rem 2rem;
+            border-top: 1px solid var(--border);
+            margin-top: 4rem;
+        }
+        .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            flex-wrap: wrap;
+            gap: 1.5rem;
+        }
+        .footer-logo { display: flex; align-items: center; gap: 0.5rem; }
+        .footer-logo img { width: 24px; height: 24px; }
+        .footer-links { display: flex; gap: 1.5rem; flex-wrap: wrap; }
+        .footer-links a { color: var(--text-muted); text-decoration: none; font-size: 0.875rem; }
+        .footer-links a:hover { color: var(--text); }
+        .footer-copy { color: var(--text-muted); font-size: 0.875rem; }
+        @media (max-width: 768px) {
+            header { padding: 0.85rem 1rem; }
+            .nav-links { display: none; }
+            .logo span { font-size: 1.2rem; }
+            main { padding-top: 6rem; }
+            .footer-content { flex-direction: column; text-align: center; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="index.html" class="logo">
+                <img src="icon/logo-64.png" alt="Zarf logosu">
+                <span>Zarf</span>
+            </a>
+            <div class="nav-actions">
+                <ul class="nav-links">
+                    <li><a href="index.html">Ana Sayfa</a></li>
+                    <li><a href="privacy.html">Gizlilik</a></li>
+                    <li><a href="terms.html" class="active">Kullanım Şartları</a></li>
+                </ul>
+                <div class="lang-switch" aria-label="Dil seçimi">
+                    <a href="terms.html" class="active">TR</a>
+                    <span>/</span>
+                    <a href="terms-en.html">EN</a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <div class="page-header">
+            <h1>Kullanım Şartları</h1>
+            <p class="updated">Son güncelleme: 11 Mart 2026</p>
+        </div>
+
+        <div class="content">
+            <div class="highlight-box">
+                <p><strong>Özet:</strong> Zarf açık kaynaklı bir e-posta istemcisidir. Yazılım "olduğu gibi" sunulur ve kullanım sorumluluğu kullanıcıya aittir.</p>
+            </div>
+
+            <h2>1. Kabul</h2>
+            <p>Zarf uygulamasını indirerek, kurarak veya kullanarak bu kullanım şartlarını kabul etmiş sayılırsınız.</p>
+
+            <h2>2. Lisans</h2>
+            <p>Zarf, açık kaynak yaklaşımıyla dağıtılır. Kaynak kod ve lisans koşulları GitHub deposunda yayınlanır.</p>
+
+            <h2>3. Kullanım kuralları</h2>
+            <ul>
+                <li>Uygulamayı yürürlükteki yasalara uygun kullanmalısınız.</li>
+                <li>Spam, kötüye kullanım veya üçüncü taraf hak ihlali amaçlı kullanıma izin verilmez.</li>
+                <li>E-posta sağlayıcılarının (Google, Microsoft, Yahoo, Yandex, vb.) kendi şartları ayrıca geçerlidir.</li>
+            </ul>
+
+            <h2>4. Sağlayıcı bağlantıları</h2>
+            <p>Zarf, farklı e-posta servislerine API veya IMAP/SMTP üzerinden bağlanır. Hesap erişimi için gerekli kimlik doğrulama verilerinin doğruluğu kullanıcı sorumluluğundadır.</p>
+
+            <h2>5. Garanti reddi</h2>
+            <p>Uygulama "OLDUĞU GİBİ" sağlanır. Kesintisiz çalışma, belirli bir ihtiyaca uygunluk veya tüm servislerle tam uyumluluk garantisi verilmez.</p>
+
+            <h2>6. Sorumluluk sınırlaması</h2>
+            <p>Yasaların izin verdiği azami ölçüde, veri kaybı, iş kesintisi veya üçüncü taraf servis arızalarından doğan dolaylı zararlardan sorumlu tutulamayız.</p>
+
+            <h2>7. Güncellemeler</h2>
+            <p>Uygulama ve bu şartlar zaman içinde güncellenebilir. Güncel metin bu sayfada yayımlanır.</p>
+
+            <h2>8. Destek</h2>
+            <p>Zarf topluluk odaklı bir projedir. Sorun bildirimi ve geliştirme talepleri GitHub üzerinden yürütülür.</p>
+
+            <h2>9. Uygulanacak hukuk</h2>
+            <p>Bu şartlara ilişkin uyuşmazlıklarda, uygulanabilir yerel hukuk hükümleri esas alınır.</p>
+
+            <h2>10. İletişim</h2>
+            <p>Bu kullanım şartlarıyla ilgili sorular için:</p>
+            <ul>
+                <li>E-posta: <a href="mailto:xinzore@gmail.com">xinzore@gmail.com</a></li>
+                <li>GitHub: <a href="https://github.com/xinzore/Zarf-Mail" target="_blank" rel="noopener">https://github.com/xinzore/Zarf-Mail</a></li>
+            </ul>
+        </div>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <div class="footer-logo">
+                <img src="icon/logo-64.png" alt="Zarf logosu">
+                <span>Zarf</span>
+            </div>
+            <div class="footer-links">
+                <a href="privacy.html">Gizlilik Politikası</a>
+                <a href="terms.html">Kullanım Şartları</a>
+                <a href="https://github.com/xinzore/Zarf-Mail" target="_blank" rel="noopener">GitHub</a>
+            </div>
+            <p class="footer-copy">© 2026 Zarf. Tüm hakları saklıdır.</p>
+        </div>
+    </footer>
+</body>
+</html>

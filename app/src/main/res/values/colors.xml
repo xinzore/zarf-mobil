@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Light Theme Colors (from desktop oklch palette) -->
+    <color name="background">#FFFFFF</color>
+    <color name="foreground">#171717</color>
+    <color name="card">#FFFFFF</color>
+    <color name="card_foreground">#171717</color>
+    <color name="primary">#1A1A1A</color>
+    <color name="primary_foreground">#FAFAFA</color>
+    <color name="secondary">#F5F5F5</color>
+    <color name="secondary_foreground">#1A1A1A</color>
+    <color name="muted">#F5F5F5</color>
+    <color name="muted_foreground">#737373</color>
+    <color name="accent">#F5F5F5</color>
+    <color name="accent_foreground">#1A1A1A</color>
+    <color name="destructive">#DC2626</color>
+    <color name="border">#E5E5E5</color>
+    <color name="surface">#FAFAFA</color>
+
+    <!-- Dark Theme Colors -->
+    <color name="dark_background">#171717</color>
+    <color name="dark_foreground">#FAFAFA</color>
+    <color name="dark_card">#262626</color>
+    <color name="dark_card_foreground">#FAFAFA</color>
+    <color name="dark_primary">#D4D4D4</color>
+    <color name="dark_primary_foreground">#1A1A1A</color>
+    <color name="dark_secondary">#333333</color>
+    <color name="dark_secondary_foreground">#FAFAFA</color>
+    <color name="dark_muted">#333333</color>
+    <color name="dark_muted_foreground">#A3A3A3</color>
+    <color name="dark_accent">#525252</color>
+    <color name="dark_accent_foreground">#FAFAFA</color>
+    <color name="dark_destructive">#EF4444</color>
+    <color name="dark_border">#FFFFFF1A</color>
+    <color name="dark_surface">#262626</color>
+
+    <!-- Brand -->
+    <color name="zarf_blue">#6C8EBF</color>
+    <color name="zarf_purple">#7C5CFC</color>
+    <color name="google_red">#DB4437</color>
+    <color name="microsoft_blue">#00A4EF</color>
+    <color name="yahoo_purple">#6001D2</color>
+</resources>

@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<animated-vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:drawable="@drawable/ic_sync_avd_vector">
+    <target
+        android:name="rotator"
+        android:animation="@animator/ic_sync_spin" />
+</animated-vector>
