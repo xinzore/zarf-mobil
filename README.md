@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="app/src/main/ic_launcher-playstore.png" alt="Zarf logo" width="144">
+</p>
+
 # Zarf
 
 Zarf is an Android email client focused on multi-account use, direct provider integrations, and a clean Compose-based UI.
